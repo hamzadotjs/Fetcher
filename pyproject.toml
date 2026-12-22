@@ -11,4 +11,4 @@ requires-python = ">=3.8"
 fetcher = "main:main"
 
 [tool.setuptools]
-py-modules = ["main", "nitch"]
+py-modules = ["main", "nitch", "default", "oneline"]
