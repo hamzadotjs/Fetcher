@@ -1,2 +1,2 @@
 [console_scripts]
-fetcher = nitch:main
+fetcher = main:main

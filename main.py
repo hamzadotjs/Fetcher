@@ -284,7 +284,7 @@ def main():
     # Build info lines
     info_lines = [
         f"{orange}{username}{white}@{green}{hostname}{reset}",
-        "====================",
+        "-" * len(f"{username}@{hostname}"),
         f"{blue}OS:{reset} {os_name}",
         f"{green}Kernel:{reset} {kernel}",
         f"{cyan}Packages:{reset} {pkg_count}",
