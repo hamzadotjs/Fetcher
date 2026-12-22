@@ -4,9 +4,14 @@ A simple `neofetch` alternative, written in Python.
 
 ## Features
 
-1. **Customizability:** Easily add or remove elements and recompile to your liking.
+1. **Customizability:** Easily add or remove elements to your liking.
 2. **Portability:** Lightweight and comes in at less than 20 Megabytes.
 3. **Custom ASCII Art:** Full support for custom ASCII art layouts.
+4. One-line layout: For smaller screens (WIP, May not look the best)
+
+## Roadmap
+- Matugen colors support: for matching the colors with your wallpaper, fellow matugen users
+- Configuration file: for easier customizability
 
 ### Regular layout preview
 ![Preview](./preview.png)
@@ -18,6 +23,8 @@ A simple `neofetch` alternative, written in Python.
 
 ![Nitch Preview](./nitch.png)
 
+## Oneline preview
+![Oneline Preview](./oneliner.png)
 ## How to Use
 
 ### 0. Install deps
@@ -39,11 +46,29 @@ pipx install -e .
 ```
 
 ### 3. Enjoy!
-Simply run `fetcher` in your terminal.
 
 ---
 
-## Alternative: Standalone Binary
+## Usage
+### Using modes.
+Each mode has its own flag, for example:
+```bash
+fetcher --nitch
+```
+uses the nitch layout, and so for each layout, oneline is `fetcher --oneline`
+### Custom ascii art
+for using custom ascii art, you need to use the `--ascii` flag and then supply the file path.
+Example:
+```bash
+fetcher --ascii ~/ascii/arch.txt
+```
+
+---
+
+## Alternative: Standalone Binary 
+> [!WARNING]
+> This method is not supported, continue at your own risk. And this method might not work at all.
+
 
 If you prefer a single executable instead:
 
@@ -59,5 +84,9 @@ pyinstaller --onefile main.py
 
 ### 3. Add to PATH
 ```bash
-ln -sf ~/Fetcher/dist/main ~/.local/bin/fetcher
+ln -sf /path/to/Fetcher/dist/main ~/.local/bin/fetcher
 ```
+
+## Credits
+- [nitch](https://github.com/ssleert/nitch) : Inspiration for the `--nitch` layout
+- [fastfetch](https://github.com/fastfetch-cli/fastfetch) : The initial reason to start this project
