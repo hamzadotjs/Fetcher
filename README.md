@@ -24,7 +24,7 @@ A simple `neofetch` alternative, written in Python.
 ![Nitch Preview](./nitch.png)
 
 ## Oneline preview
-![Oneline Preview](./oneliner.png)
+![Oneline Preview](./oneline.png)
 ## How to Use
 
 ### 0. Install deps
