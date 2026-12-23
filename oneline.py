@@ -82,7 +82,31 @@ def main():
     except:
         bat = "?"
 
-    print(f"{os_name} kernel {kernel} cpu {cpu} {used}/{total} Ram uptime {uptime} bat {bat}%")
+    blue    = "\033[38;2;122;162;247m"
+    purple  = "\033[38;2;187;154;247m"
+    cyan    = "\033[38;2;125;207;255m"
+    green   = "\033[38;2;158;206;106m"
+    magenta = "\033[38;2;255;117;127m"
+    yellow  = "\033[38;2;224;175;104m"
+    orange  = "\033[38;2;255;158;100m"
+    red     = "\033[38;2;247;118;142m"
+    white   = "\033[37m"
+    reset   = "\033[0m"
+
+    colors = {
+        'blue': blue,
+        'purple': purple,
+        'cyan': cyan,
+        'green': green,
+        'magenta': magenta,
+        'yellow': yellow,
+        'orange': orange,
+        'red': red,
+        'white': white,
+        'reset': reset
+    }
+
+    print(f"{blue}{os_name}{reset} {green}kernel {reset}{kernel} {magenta}cpu {reset}{cpu} {orange}Ram {reset}{used}/{total}  {red}uptime {reset}{uptime} {purple}bat {reset}{bat}%")
 
 if __name__ == "__main__":
     main()
