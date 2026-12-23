@@ -82,7 +82,7 @@ def main():
     except:
         bat = "?"
 
-    print(f"{os_name} kernel {kernel} {pkg} packages {shell} shell {term} term {wm} wm {cpu} {used}/{total}GB Ram {uptime} uptime Age {age} {bat}% battery")
+    print(f"{os_name} kernel {kernel} cpu {cpu} {used}/{total} Ram uptime {uptime} bat {bat}%")
 
 if __name__ == "__main__":
     main()
