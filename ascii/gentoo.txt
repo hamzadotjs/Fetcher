@@ -1,9 +1,19 @@
 
-
-{purple}          _-----_
-          (       \
-          \   {white}o{purple}   \
-{blue}          \       )
-          /      _/
-         (      _-
-          \____-{reset}
+{purple}         -/oyddmdhs+:.
+     -o{white}dNMMMMMMMMNNmhy+{purple}-`
+   -y{white}NMMMMMMMMMMMNNNmmdhy{purple}+-
+ `o{white}mMMMMMMMMMMMMNmdmmmmddhhy{purple}/`
+ om{white}MMMMMMMMMMMN{purple}hhyyyo{white}hmdddhhhd{purple}o`
+.y{white}dMMMMMMMMMMd{purple}hs++so/s{white}mdddhhhhdm{purple}+`
+ oy{white}hdmNMMMMMMMN{purple}dyooy{white}dmddddhhhhyhN{purple}d.
+  :o{white}yhhdNNMMMMMMMNNNmmdddhhhhhyym{purple}Mh
+    .:{white}+sydNMMMMMNNNmmmdddhhhhhhmM{purple}my
+       /m{white}MMMMMMNNNmmmdddhhhhhmMNh{purple}s:
+    `o{white}NMMMMMMMNNNmmmddddhhdmMNhs{purple}+`
+  `s{white}NMMMMMMMMNNNmmmdddddmNMmhs{purple}/.
+ /N{white}MMMMMMMMNNNNmmmdddmNMNdso{purple}:`
++M{white}MMMMMMNNNNNmmmmdmNMNdso{purple}/-
+yM{white}MNNNNNNNmmmmmNNMmhs+/{purple}-`
+/h{white}MMNNNNNNNNMNdhs++/{purple}-`
+`/{white}ohdmmddhys+++/:{purple}.`
+  `-//////:--.{reset}

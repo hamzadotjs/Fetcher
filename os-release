@@ -1,0 +1,17 @@
+NAME=NixOS
+ID=nixos
+VENDOR_NAME=NixOS
+VERSION="27.05 (Axolotl)"
+VERSION_CODENAME=axolotl
+VERSION_ID="27.05"
+BUILD_ID=27.05
+PRETTY_NAME="NixOS 27.05 (Axolotl)"
+CPE_NAME="cpe:/o:nixos:nixos:27.05"
+LOGO="nix-snowflake"
+HOME_URL="https://nixos.org/"
+VENDOR_URL="https://nixos.org/"
+DOCUMENTATION_URL="https://nixos.org/learn.html"
+SUPPORT_URL="https://nixos.org/community.html"
+BUG_REPORT_URL="https://github.com/NixOS/nixpkgs/issues"
+ANSI_COLOR="0;38;2;126;186;228"
+DEFAULT_HOSTNAME=nixos
